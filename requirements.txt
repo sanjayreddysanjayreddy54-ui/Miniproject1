@@ -1,0 +1,21 @@
+# GenBI - Backend Dependencies
+# Foundation (Phase 1)
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-dotenv>=1.0.1
+
+# Database & Authentication (Phase 2)
+sqlalchemy>=2.0.28
+pyjwt>=2.8.0
+bcrypt>=4.1.0
+email-validator>=2.1.0
+
+# Planned for Phase 3 (Data Processing & BI)
+# pandas>=2.2.0
+# numpy>=1.26.0
+# openpyxl>=3.1.2
+
+# Planned for Phase 4 (AI & PDF)
+# google-generativeai>=0.4.1
+# reportlab>=4.1.0
